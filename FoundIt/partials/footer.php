@@ -1,0 +1,1 @@
+</main><footer class="site-footer"><a href="index.php">FoundIt</a><p>Giúp đồ thất lạc tìm lại chủ trong khuôn viên trường.</p><small>PHP Lab03 · Ứng dụng thực hành, có dữ liệu minh họa.</small></footer></div></body></html>
