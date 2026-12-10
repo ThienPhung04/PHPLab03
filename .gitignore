@@ -1,0 +1,9 @@
+**/config.php
+**/uploads/products/*
+**/uploads/avatars/*
+**/uploads/items/*
+!**/uploads/**/.gitkeep
+*.log
+__pycache__/
+.playwright-cli/
+submission/*.zip
