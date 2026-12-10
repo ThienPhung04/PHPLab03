@@ -1,0 +1,664 @@
+[
+  {
+    "test": "T01 default open / 8 per page",
+    "expected": 8,
+    "actual": 8,
+    "result": "PASS"
+  },
+  {
+    "test": "T01 no returned cards",
+    "expected": false,
+    "actual": false,
+    "result": "PASS"
+  },
+  {
+    "test": "T02 electronics and all status",
+    "expected": 3,
+    "actual": 3,
+    "result": "PASS"
+  },
+  {
+    "test": "T03 SQL injection treated as text",
+    "expected": 0,
+    "actual": 0,
+    "result": "PASS"
+  },
+  {
+    "test": "T04 invalid category/status fallback",
+    "expected": 8,
+    "actual": 8,
+    "result": "PASS"
+  },
+  {
+    "test": "Array filters safe",
+    "expected": 200,
+    "actual": 200,
+    "result": "PASS"
+  },
+  {
+    "test": "Paging preserved filter",
+    "expected": true,
+    "actual": true,
+    "result": "PASS"
+  },
+  {
+    "test": "Paging out of range clamped",
+    "expected": 200,
+    "actual": 200,
+    "result": "PASS"
+  },
+  {
+    "test": "T05 detail invalid ID 999999",
+    "expected": 404,
+    "actual": 404,
+    "result": "PASS"
+  },
+  {
+    "test": "T05 detail invalid ID abc",
+    "expected": 404,
+    "actual": 404,
+    "result": "PASS"
+  },
+  {
+    "test": "T05 detail invalid ID -1",
+    "expected": 404,
+    "actual": 404,
+    "result": "PASS"
+  },
+  {
+    "test": "T05 detail invalid ID 1%20OR%201=1",
+    "expected": 404,
+    "actual": 404,
+    "result": "PASS"
+  },
+  {
+    "test": "T05 array ID",
+    "expected": 404,
+    "actual": 404,
+    "result": "PASS"
+  },
+  {
+    "test": "T06 guest create redirects",
+    "expected": 303,
+    "actual": 303,
+    "result": "PASS"
+  },
+  {
+    "test": "FoundIt register success",
+    "expected": 303,
+    "actual": 303,
+    "result": "PASS"
+  },
+  {
+    "test": "FoundIt role injection ignored",
+    "expected": "user",
+    "actual": "user",
+    "result": "PASS"
+  },
+  {
+    "test": "FoundIt password is hash",
+    "expected": true,
+    "actual": true,
+    "result": "PASS"
+  },
+  {
+    "test": "FoundIt regenerate session ID",
+    "expected": true,
+    "actual": true,
+    "result": "PASS"
+  },
+  {
+    "test": "FoundIt register success",
+    "expected": 303,
+    "actual": 303,
+    "result": "PASS"
+  },
+  {
+    "test": "FoundIt role injection ignored",
+    "expected": "user",
+    "actual": "user",
+    "result": "PASS"
+  },
+  {
+    "test": "FoundIt password is hash",
+    "expected": true,
+    "actual": true,
+    "result": "PASS"
+  },
+  {
+    "test": "FoundIt regenerate session ID",
+    "expected": true,
+    "actual": true,
+    "result": "PASS"
+  },
+  {
+    "test": "FoundIt regenerate session ID",
+    "expected": true,
+    "actual": true,
+    "result": "PASS"
+  },
+  {
+    "test": "T07 invalid fields rejected",
+    "expected": 422,
+    "actual": 422,
+    "result": "PASS"
+  },
+  {
+    "test": "T07 multiple field errors",
+    "expected": true,
+    "actual": true,
+    "result": "PASS"
+  },
+  {
+    "test": "Invalid real/calendar date",
+    "expected": 422,
+    "actual": 422,
+    "result": "PASS"
+  },
+  {
+    "test": "Invalid real/calendar date",
+    "expected": 422,
+    "actual": 422,
+    "result": "PASS"
+  },
+  {
+    "test": "T08 missing required photo",
+    "expected": 422,
+    "actual": 422,
+    "result": "PASS"
+  },
+  {
+    "test": "T08 reject shell.jpg",
+    "expected": 422,
+    "actual": 422,
+    "result": "PASS"
+  },
+  {
+    "test": "T08 reject big-photo.jpg",
+    "expected": 422,
+    "actual": 422,
+    "result": "PASS"
+  },
+  {
+    "test": "T08 rejected uploads leave no files",
+    "expected": [
+      "C:\\xampp\\htdocs\\PHPLab03\\FoundIt\\uploads\\items\\.gitkeep",
+      "C:\\xampp\\htdocs\\PHPLab03\\FoundIt\\uploads\\items\\063f3e9ece7daed71a61b958a823ab29.png",
+      "C:\\xampp\\htdocs\\PHPLab03\\FoundIt\\uploads\\items\\27d8a3a0c52ace56139043def0eb2d15.png",
+      "C:\\xampp\\htdocs\\PHPLab03\\FoundIt\\uploads\\items\\29042ff055f7b3d6b91230b5829d3aa1.png",
+      "C:\\xampp\\htdocs\\PHPLab03\\FoundIt\\uploads\\items\\3c83cf675d7b66fa1fb11d029eb69306.png",
+      "C:\\xampp\\htdocs\\PHPLab03\\FoundIt\\uploads\\items\\4bbdcd9d4d45bd83a840e8c322627cf5.png",
+      "C:\\xampp\\htdocs\\PHPLab03\\FoundIt\\uploads\\items\\89bcc9289f93466d6d9f3824935d9814.png",
+      "C:\\xampp\\htdocs\\PHPLab03\\FoundIt\\uploads\\items\\916a995fa0def76ee414e387b2e5917d.png",
+      "C:\\xampp\\htdocs\\PHPLab03\\FoundIt\\uploads\\items\\a280b5abe6dd5e04b0e5fef2e186fe87.png",
+      "C:\\xampp\\htdocs\\PHPLab03\\FoundIt\\uploads\\items\\b0cb0389d752e3654fd3ee99931bb59c.png",
+      "C:\\xampp\\htdocs\\PHPLab03\\FoundIt\\uploads\\items\\c28dd7370f4379c5e82f65c444114fdb.png",
+      "C:\\xampp\\htdocs\\PHPLab03\\FoundIt\\uploads\\items\\c8bd74b99fbea9ca444b85c560f4f148.png",
+      "C:\\xampp\\htdocs\\PHPLab03\\FoundIt\\uploads\\items\\ecbb854a06a84d7b55e79532ecc8cb1e.png"
+    ],
+    "actual": [
+      "C:\\xampp\\htdocs\\PHPLab03\\FoundIt\\uploads\\items\\.gitkeep",
+      "C:\\xampp\\htdocs\\PHPLab03\\FoundIt\\uploads\\items\\063f3e9ece7daed71a61b958a823ab29.png",
+      "C:\\xampp\\htdocs\\PHPLab03\\FoundIt\\uploads\\items\\27d8a3a0c52ace56139043def0eb2d15.png",
+      "C:\\xampp\\htdocs\\PHPLab03\\FoundIt\\uploads\\items\\29042ff055f7b3d6b91230b5829d3aa1.png",
+      "C:\\xampp\\htdocs\\PHPLab03\\FoundIt\\uploads\\items\\3c83cf675d7b66fa1fb11d029eb69306.png",
+      "C:\\xampp\\htdocs\\PHPLab03\\FoundIt\\uploads\\items\\4bbdcd9d4d45bd83a840e8c322627cf5.png",
+      "C:\\xampp\\htdocs\\PHPLab03\\FoundIt\\uploads\\items\\89bcc9289f93466d6d9f3824935d9814.png",
+      "C:\\xampp\\htdocs\\PHPLab03\\FoundIt\\uploads\\items\\916a995fa0def76ee414e387b2e5917d.png",
+      "C:\\xampp\\htdocs\\PHPLab03\\FoundIt\\uploads\\items\\a280b5abe6dd5e04b0e5fef2e186fe87.png",
+      "C:\\xampp\\htdocs\\PHPLab03\\FoundIt\\uploads\\items\\b0cb0389d752e3654fd3ee99931bb59c.png",
+      "C:\\xampp\\htdocs\\PHPLab03\\FoundIt\\uploads\\items\\c28dd7370f4379c5e82f65c444114fdb.png",
+      "C:\\xampp\\htdocs\\PHPLab03\\FoundIt\\uploads\\items\\c8bd74b99fbea9ca444b85c560f4f148.png",
+      "C:\\xampp\\htdocs\\PHPLab03\\FoundIt\\uploads\\items\\ecbb854a06a84d7b55e79532ecc8cb1e.png"
+    ],
+    "result": "PASS"
+  },
+  {
+    "test": "T09 create valid/PRG",
+    "expected": 303,
+    "actual": 303,
+    "result": "PASS"
+  },
+  {
+    "test": "T09 owner from session",
+    "expected": 4,
+    "actual": 4,
+    "result": "PASS"
+  },
+  {
+    "test": "New item always open",
+    "expected": "open",
+    "actual": "open",
+    "result": "PASS"
+  },
+  {
+    "test": "Random filename",
+    "expected": true,
+    "actual": true,
+    "result": "PASS"
+  },
+  {
+    "test": "Guest email private in HTML",
+    "expected": false,
+    "actual": false,
+    "result": "PASS"
+  },
+  {
+    "test": "Logged-in user sees contact email",
+    "expected": true,
+    "actual": true,
+    "result": "PASS"
+  },
+  {
+    "test": "T10 other user GET edit",
+    "expected": 403,
+    "actual": 403,
+    "result": "PASS"
+  },
+  {
+    "test": "Other user POST edit",
+    "expected": 403,
+    "actual": 403,
+    "result": "PASS"
+  },
+  {
+    "test": "T11 other user item_delete.php",
+    "expected": 403,
+    "actual": 403,
+    "result": "PASS"
+  },
+  {
+    "test": "T12 GET item_delete.php",
+    "expected": 405,
+    "actual": 405,
+    "result": "PASS"
+  },
+  {
+    "test": "T12 missing token item_delete.php",
+    "expected": 403,
+    "actual": 403,
+    "result": "PASS"
+  },
+  {
+    "test": "T11 other user item_status.php",
+    "expected": 403,
+    "actual": 403,
+    "result": "PASS"
+  },
+  {
+    "test": "T12 GET item_status.php",
+    "expected": 405,
+    "actual": 405,
+    "result": "PASS"
+  },
+  {
+    "test": "T12 missing token item_status.php",
+    "expected": 403,
+    "actual": 403,
+    "result": "PASS"
+  },
+  {
+    "test": "Forbidden requests do not mutate",
+    "expected": {
+      "id": 13,
+      "user_id": 4,
+      "title": "qaf77db8e86 Tai nghe kiểm thử",
+      "description": "Mô tả đồ vật dùng để kiểm tra nghiệp vụ và phân quyền.",
+      "category": "electronics",
+      "location": "Thư viện tầng 2",
+      "found_date": "2026-01-10",
+      "status": "open",
+      "photo": "fbc908d5e6f73f2b19993c986e50af92.png",
+      "created_at": "2026-12-10 09:46:04",
+      "updated_at": null
+    },
+    "actual": {
+      "id": 13,
+      "user_id": 4,
+      "title": "qaf77db8e86 Tai nghe kiểm thử",
+      "description": "Mô tả đồ vật dùng để kiểm tra nghiệp vụ và phân quyền.",
+      "category": "electronics",
+      "location": "Thư viện tầng 2",
+      "found_date": "2026-01-10",
+      "status": "open",
+      "photo": "fbc908d5e6f73f2b19993c986e50af92.png",
+      "created_at": "2026-12-10 09:46:04",
+      "updated_at": null
+    },
+    "result": "PASS"
+  },
+  {
+    "test": "T13 mark returned",
+    "expected": 303,
+    "actual": 303,
+    "result": "PASS"
+  },
+  {
+    "test": "T13 DB status",
+    "expected": "returned",
+    "actual": "returned",
+    "result": "PASS"
+  },
+  {
+    "test": "T13 hidden from default open search",
+    "expected": 0,
+    "actual": 0,
+    "result": "PASS"
+  },
+  {
+    "test": "Returned filter finds record",
+    "expected": 1,
+    "actual": 1,
+    "result": "PASS"
+  },
+  {
+    "test": "Owner edit with replacement photo",
+    "expected": 303,
+    "actual": 303,
+    "result": "PASS"
+  },
+  {
+    "test": "Edit cannot change owner",
+    "expected": 4,
+    "actual": 4,
+    "result": "PASS"
+  },
+  {
+    "test": "Old image removed after edit",
+    "expected": false,
+    "actual": false,
+    "result": "PASS"
+  },
+  {
+    "test": "New image exists",
+    "expected": true,
+    "actual": true,
+    "result": "PASS"
+  },
+  {
+    "test": "Owner edit can retain image",
+    "expected": 303,
+    "actual": 303,
+    "result": "PASS"
+  },
+  {
+    "test": "Invalid edit keeps record/photo",
+    "expected": 422,
+    "actual": 422,
+    "result": "PASS"
+  },
+  {
+    "test": "Image preserved on invalid edit",
+    "expected": "bf9910c2f09f338b554c4f1c073d3978.webp",
+    "actual": "bf9910c2f09f338b554c4f1c073d3978.webp",
+    "result": "PASS"
+  },
+  {
+    "test": "T15 normal user admin gate",
+    "expected": 403,
+    "actual": 403,
+    "result": "PASS"
+  },
+  {
+    "test": "Admin cannot change own role",
+    "expected": 422,
+    "actual": 422,
+    "result": "PASS"
+  },
+  {
+    "test": "Admin promote user",
+    "expected": 303,
+    "actual": 303,
+    "result": "PASS"
+  },
+  {
+    "test": "Role promotion effective without relogin",
+    "expected": 200,
+    "actual": 200,
+    "result": "PASS"
+  },
+  {
+    "test": "Role demotion effective without relogin",
+    "expected": 403,
+    "actual": 403,
+    "result": "PASS"
+  },
+  {
+    "test": "T14 admin deletes other user item",
+    "expected": 303,
+    "actual": 303,
+    "result": "PASS"
+  },
+  {
+    "test": "T14 deleted from database",
+    "expected": [],
+    "actual": [],
+    "result": "PASS"
+  },
+  {
+    "test": "T14 image deleted",
+    "expected": false,
+    "actual": false,
+    "result": "PASS"
+  },
+  {
+    "test": "Profile update own user/avatar",
+    "expected": 303,
+    "actual": 303,
+    "result": "PASS"
+  },
+  {
+    "test": "Profile forged ID ignored",
+    "expected": {
+      "full_name": "Quản trị viên"
+    },
+    "actual": {
+      "full_name": "Quản trị viên"
+    },
+    "result": "PASS"
+  },
+  {
+    "test": "Avatar stored under random name",
+    "expected": true,
+    "actual": true,
+    "result": "PASS"
+  },
+  {
+    "test": "My items not another user list",
+    "expected": false,
+    "actual": false,
+    "result": "PASS"
+  },
+  {
+    "test": "Logout GET rejected",
+    "expected": 405,
+    "actual": 405,
+    "result": "PASS"
+  },
+  {
+    "test": "Logout requires CSRF",
+    "expected": 403,
+    "actual": 403,
+    "result": "PASS"
+  },
+  {
+    "test": "Logout POST success",
+    "expected": 303,
+    "actual": 303,
+    "result": "PASS"
+  },
+  {
+    "test": "After logout profile redirects",
+    "expected": 303,
+    "actual": 303,
+    "result": "PASS"
+  },
+  {
+    "test": "MiniShop initial 6 cards",
+    "expected": 6,
+    "actual": 6,
+    "result": "PASS"
+  },
+  {
+    "test": "MiniShop q chuot",
+    "expected": 1,
+    "actual": 1,
+    "result": "PASS"
+  },
+  {
+    "test": "MiniShop SQL injection literal",
+    "expected": 0,
+    "actual": 0,
+    "result": "PASS"
+  },
+  {
+    "test": "MiniShop sort whitelist",
+    "expected": 200,
+    "actual": 200,
+    "result": "PASS"
+  },
+  {
+    "test": "MiniShop page 2",
+    "expected": 2,
+    "actual": 2,
+    "result": "PASS"
+  },
+  {
+    "test": "MiniShop register success",
+    "expected": 303,
+    "actual": 303,
+    "result": "PASS"
+  },
+  {
+    "test": "MiniShop role injection ignored",
+    "expected": "user",
+    "actual": "user",
+    "result": "PASS"
+  },
+  {
+    "test": "MiniShop password is hash",
+    "expected": true,
+    "actual": true,
+    "result": "PASS"
+  },
+  {
+    "test": "MiniShop regenerate session ID",
+    "expected": true,
+    "actual": true,
+    "result": "PASS"
+  },
+  {
+    "test": "MiniShop user forbidden product_create.php",
+    "expected": 403,
+    "actual": 403,
+    "result": "PASS"
+  },
+  {
+    "test": "MiniShop user forbidden admin_users.php",
+    "expected": 403,
+    "actual": 403,
+    "result": "PASS"
+  },
+  {
+    "test": "MiniShop user forbidden product_edit.php?id=1",
+    "expected": 403,
+    "actual": 403,
+    "result": "PASS"
+  },
+  {
+    "test": "MiniShop guest redirect admin page",
+    "expected": 303,
+    "actual": 303,
+    "result": "PASS"
+  },
+  {
+    "test": "MiniShop login generic error",
+    "expected": true,
+    "actual": true,
+    "result": "PASS"
+  },
+  {
+    "test": "MiniShop regenerate session ID",
+    "expected": true,
+    "actual": true,
+    "result": "PASS"
+  },
+  {
+    "test": "MiniShop invalid text reports 3 errors",
+    "expected": true,
+    "actual": true,
+    "result": "PASS"
+  },
+  {
+    "test": "MiniShop no INSERT when invalid",
+    "expected": 8,
+    "actual": 8,
+    "result": "PASS"
+  },
+  {
+    "test": "MiniShop rejects fake JPG",
+    "expected": true,
+    "actual": true,
+    "result": "PASS"
+  },
+  {
+    "test": "MiniShop valid create",
+    "expected": 303,
+    "actual": 303,
+    "result": "PASS"
+  },
+  {
+    "test": "MiniShop invalid edit 404",
+    "expected": 404,
+    "actual": 404,
+    "result": "PASS"
+  },
+  {
+    "test": "MiniShop edit",
+    "expected": 303,
+    "actual": 303,
+    "result": "PASS"
+  },
+  {
+    "test": "MiniShop edited price",
+    "expected": 500000,
+    "actual": 500000,
+    "result": "PASS"
+  },
+  {
+    "test": "MiniShop removed old image",
+    "expected": false,
+    "actual": false,
+    "result": "PASS"
+  },
+  {
+    "test": "MiniShop GET delete 405",
+    "expected": 405,
+    "actual": 405,
+    "result": "PASS"
+  },
+  {
+    "test": "MiniShop delete missing token 403",
+    "expected": 403,
+    "actual": 403,
+    "result": "PASS"
+  },
+  {
+    "test": "MiniShop user cannot POST delete",
+    "expected": 403,
+    "actual": 403,
+    "result": "PASS"
+  },
+  {
+    "test": "MiniShop delete product",
+    "expected": 303,
+    "actual": 303,
+    "result": "PASS"
+  },
+  {
+    "test": "MiniShop product deleted",
+    "expected": [],
+    "actual": [],
+    "result": "PASS"
+  }
+]
