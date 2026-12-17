@@ -2,7 +2,7 @@
 
 Bài thực hành PHP thuần kết nối MySQL bằng PDO, chạy local.
 - **MiniShop**: bài mẫu tham khảo từ file Instruction.
-- **FoundIt**: bài mình tự làm theo Requirement (web quản lý đồ thất lạc trong trường).
+- **FoundIt**: bài tự làm theo Requirement (web quản lý đồ thất lạc trong trường).
 
 ## Cách chạy trên máy bằng XAMPP
 
